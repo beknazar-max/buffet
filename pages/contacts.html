@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/contacts.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <title>Контакты - Buffet</title>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">BUFFET</div>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="contacts.html">Бронирование</a></li>
+        </ul>
+    </nav>
+
+    <main class="contact-container">
+        <section class="contact-info">
+            <h2>Наши контакты</h2>
+            <p>📍 Чуй пр, 174</p>
+            <p>📞 Телефон: +996(505) 60 60 60</p>
+            <p>⏰ Режим работы: 09:00 - 22:00</p>
+        </section>
+
+        <section class="booking-form">
+            <h2>Напишите нам</h2>
+            <form id="bookForm">
+                <div class="form-group">
+                    <label>Имя</label>
+                    <input type="text" id="name" placeholder="Введите имя" required>
+                </div>
+                <div class="form-group">
+                    <label>Дата и время</label>
+                    <input type="datetime-local" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Количество гостей</label>
+                    <select id="guests">
+                        <option value="1">1 человек</option>
+                        <option value="2">2 человека</option>
+                        <option value="4">Компания (4+)</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Забронировать</button>
+            </form>
+            <div id="message"></div>
+        </section>
+    </main>
+
+    <script src="../js/contacts.js"></script>
+</body>
+
+</html>

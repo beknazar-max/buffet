@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - Buffet</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/global.css">
+
+</head>
+
+<body>
+    <nav>
+        <div class="logo">BUFFET</div>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="contacts.html">Бронирование</a></li>
+        </ul>
+    </nav>
+    <section class="menu-section">
+        <h1 class="conteiner">Наше Меню</h1>
+
+        <div class="menu-filters conteiner">
+            <button class="filter-btn active" onclick="filterMenu('all')">Все</button>
+            <button class="filter-btn" onclick="filterMenu('breakfast')">Завтраки</button>
+            <button class="filter-btn" onclick="filterMenu('main')">Горячее</button>
+            <button class="filter-btn" onclick="filterMenu('dessert')">Десерты</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+            <div class="menu-item breakfast">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=500&q=80" alt="Омлет">
+                <div class="menu-info">
+                    <h3>Омлет с трюфелем</h3>
+                    <p>Воздушный омлет с сыром и маслом белого трюфеля.</p>
+                    <span class="price">450 c</span>
+                </div>
+            </div>
+
+            <div class="menu-item breakfast">
+                <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=500&q=80" alt="Сырники">
+                <div class="menu-info">
+                    <h3>Сырники со сметаной</h3>
+                    <p>Домашние сырники из фермерского творога.</p>
+                    <span class="price">380 c</span>
+                </div>
+            </div>
+
+            <div class="menu-item main">
+                <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=500&q=80" alt="Суп">
+                <div class="menu-info">
+                    <h3>Крем-суп из тыквы</h3>
+                    <p>Подается с кедровыми орешками и гренками.</p>
+                    <span class="price">420 c</span>
+                </div>
+            </div>
+
+            <div class="menu-item main">
+                <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=500&q=80" alt="Паста">
+                <div class="menu-info">
+                    <h3>Паста Карбонара</h3>
+                    <p>Классическая паста с гуанчале и желтком.</p>
+                    <span class="price">590 c</span>
+                </div>
+            </div>
+
+            <div class="menu-item dessert">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&q=80" alt="Круассан">
+                <div class="menu-info">
+                    <h3>Круассан классический</h3>
+                    <p>Свежевыпеченный на французском масле.</p>
+                    <span class="price">190 c</span>
+                </div>
+            </div>
+
+            <div class="menu-item dessert">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=500&q=80" alt="Чизкейк">
+                <div class="menu-info">
+                    <h3>Чизкейк Сан-Себастьян</h3>
+                    <p>Нежный обожженный десерт с ягодным соусом.</p>
+                    <span class="price">480 c</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="../js/menu.js"></script>
+</body>
+
+</html>
